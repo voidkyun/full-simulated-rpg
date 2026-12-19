@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 093d0cfe80c97e945a34d169c5034f71, type: 3}
+  m_Name: EntitySetDefinition
+  m_EditorClassIdentifier: Assembly-CSharp::EntitySetDefinition
+  _definitions:
+  - Name: "\u4F4F\u6C111"
+    ArchetypeKey: 
+    FactionRole: 1
+    ScheduleRef: default
+  - Name: "\u4F4F\u6C112"
+    ArchetypeKey: 
+    FactionRole: 1
+    ScheduleRef: default
+  - Name: "\u4F4F\u6C113"
+    ArchetypeKey: 
+    FactionRole: 1
+    ScheduleRef: default
+  - Name: "\u5546\u4EBA"
+    ArchetypeKey: 
+    FactionRole: 2
+    ScheduleRef: default
+  - Name: "\u885B\u5175"
+    ArchetypeKey: 
+    FactionRole: 3
+    ScheduleRef: default
+  - Name: "\u8239\u54E1"
+    ArchetypeKey: 
+    FactionRole: 1
+    ScheduleRef: default
+  - Name: "\u65C5\u4EBA"
+    ArchetypeKey: 
+    FactionRole: 4
+    ScheduleRef: default
+  - Name: "\u4F4F\u4EBAA"
+    ArchetypeKey: 
+    FactionRole: 1
+    ScheduleRef: default
+  - Name: "\u4F4F\u4EBAB"
+    ArchetypeKey: 
+    FactionRole: 1
+    ScheduleRef: default
+  - Name: "\u4F4F\u4EBAC"
+    ArchetypeKey: 
+    FactionRole: 1
+    ScheduleRef: default

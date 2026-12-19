@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f8dc146fd796f3408c2082377455779, type: 3}
+  m_Name: MapDefinition
+  m_EditorClassIdentifier: Assembly-CSharp::MapDefinition
+  _nodes:
+  - Id: 0
+    Name: "\u6E2F"
+  - Id: 1
+    Name: "\u5E02\u5834"
+  - Id: 2
+    Name: "\u9152\u5834"
+  - Id: 3
+    Name: "\u5F79\u6240"
+  - Id: 4
+    Name: "\u4F4F\u5C451"
+  - Id: 5
+    Name: "\u4F4F\u5C452"
+  - Id: 6
+    Name: "\u4F4F\u5C453"
+  - Id: 7
+    Name: "\u30E9\u30B0\u30FC\u30F3\u7ACB\u5165\u7981\u6B62\u533A\u57DF"
+  _edges:
+  - From: 0
+    To: 1
+    WeightTicks: 600
+  - From: 0
+    To: 3
+    WeightTicks: 360
+  - From: 0
+    To: 7
+    WeightTicks: 500
+  - From: 1
+    To: 2
+    WeightTicks: 180
+  - From: 1
+    To: 3
+    WeightTicks: 240
+  - From: 1
+    To: 4
+    WeightTicks: 180
+  - From: 1
+    To: 5
+    WeightTicks: 180
+  - From: 1
+    To: 6
+    WeightTicks: 600
+  - From: 2
+    To: 4
+    WeightTicks: 180
+  - From: 2
+    To: 5
+    WeightTicks: 180
+  - From: 4
+    To: 5
+    WeightTicks: 180
+  - From: 5
+    To: 6
+    WeightTicks: 180
+  _propagationNodeIds: 0200000001000000

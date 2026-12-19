@@ -1,0 +1,32 @@
+# EditorConfig: https://editorconfig.org
+# UTF-8 and LF for this repo
+
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.cs]
+indent_style = space
+indent_size = 4
+
+[*.{meta,asset,unity,prefab,mat,anim,controller,overrideController,physicMaterial,physicsMaterial2D}]
+charset = utf-8
+end_of_line = lf
+indent_size = 2
+
+[*.{json,asmdef,asmref,inputactions,shadergraph,shadersubgraph}]
+charset = utf-8
+end_of_line = lf
+indent_size = 2
+
+[*.{yml,yaml}]
+charset = utf-8
+end_of_line = lf
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false

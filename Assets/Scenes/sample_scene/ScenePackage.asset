@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 620b146658bc85544b9d9c925b678523, type: 3}
+  m_Name: ScenePackage
+  m_EditorClassIdentifier: Assembly-CSharp::ScenePackage
+  _mapDefinition: {fileID: 11400000, guid: f825202c76721c94889a9e18da929527, type: 2}
+  _entitySetDefinition: {fileID: 11400000, guid: 142f6444a61e00a499acd9fae1abecc2, type: 2}
+  _entityVisualDefinitions:
+  - {fileID: 11400000, guid: 4ea5801674b7bd142bf072d71c8977bd, type: 2}
+  _scenarioDefinitions:
+  - {fileID: 11400000, guid: 4d433c3336cdd2941a8718279576caf0, type: 2}
+  _simSettings: {fileID: 11400000, guid: b312597d33c43744c9374c3318addede, type: 2}
+  _scheduleSet: {fileID: 11400000, guid: be0126885af653a46b1c53684fe88edf, type: 2}
